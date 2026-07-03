@@ -1,0 +1,10 @@
+streamlit
+langchain
+langchain-community
+langchain-text-splitters
+chromadb
+PyPDF2
+pandas
+python-dotenv
+requests
+beautifulsoup4
